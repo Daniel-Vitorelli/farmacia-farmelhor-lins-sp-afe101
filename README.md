@@ -1,2 +1,3 @@
-# farmacia-farmelhor-lins-sp-afe101
-Farmácia em Ribeiro, Lins - site oficial
+# Farmácia FarMelhor Lins-SP
+
+Site gerado com dados publicos do Google Maps. Layout: Farmácia e drogaria.
